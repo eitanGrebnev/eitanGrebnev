@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi, I'm Eitan Grebnev. I'm an Informatics and Linguistics undergrad at University Of Washington. <br>My main focus is on cybersecurity and devOps. <br>I'm always open to learning new things and I'm planning on going into undergrad research for ML or computational linguistics. <br><br><br>🎈 Fun fact about me:<br>I'm obsessed with coffee, I've been trying out and roasting custom blends for awhile now. <br>
+Hi, I'm Eitan Grebnev. I'm an Informatics and Linguistics undergrad at University Of Washington. <br>My main focus is on cybersecurity and devOps. <br>I'm always open to learning new things and I'm planning on going into undergrad research for ML or computational linguistics. <br><br><br>🎈 Fun fact about me:<br>I'm obsessed with coffee, I've been trying out and roasting custom blends for awhile now. <br> <br> Proud owner of https://eitan.grebnev.org/ and https://students.washington.edu/eitang/ <br> 
 
 
 ## 🌐 Socials:
